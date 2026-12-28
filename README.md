@@ -8,7 +8,7 @@
 
 ## AI use:
 
-I used claude to help me understand confusing concepts and to fix errors i kept getting in my code. I also used it for a draft of the README.
+I used claude to help me understand confusing concepts and to fix errors i kept getting in my code. I used claude for a draft of the README. I also asked claude to commit and push the q4-abstraction folder for me.
 
 ## QUESTION 1: ENCAPSULATION
 
